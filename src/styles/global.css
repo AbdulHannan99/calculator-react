@@ -1,0 +1,71 @@
+:root {
+  --bg: #f0f0f0;
+  --card: #ffffff;
+  --muted: #e0e0e0;
+  --primary: #111827;
+  --accent: #2563eb;
+  --danger: #b91c1c;
+  --ok: #065f46;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial;
+  background: var(--bg);
+  display: grid;
+  place-items: start center;
+  padding: 40px 16px;
+}
+
+.container { width: 100%; max-width: 560px; }
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 16px;
+}
+
+.title { font-size: 18px; font-weight: 700; color: var(--primary); margin: 0; }
+
+.row { display: flex; gap: 10px; }
+
+.input {
+  width: 100%; height: 56px; font-size: 22px;
+  border: 1px solid #ddd; border-radius: 10px; padding: 12px 14px; outline: none;
+}
+
+.grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 10px; margin-top: 16px;
+}
+
+.btn {
+  height: 56px; border: 0; border-radius: 10px; cursor: pointer;
+  background: var(--muted); font-size: 20px; font-weight: 600;
+}
+.btn:hover { filter: brightness(0.97); }
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--accent); color: white; }
+.btn.danger { background: #fee2e2; color: var(--danger); }
+.btn.ok { background: #d1fae5; color: var(--ok); }
+
+.history {
+  margin-top: 16px; background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 16px;
+}
+.history h3 { margin: 0 0 8px 0; font-size: 16px; }
+.history-list { display: grid; gap: 6px; max-height: 280px; overflow: auto; }
+.history-item {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 15px; padding: 8px 10px; background: #fafafa; border: 1px solid #eee; border-radius: 8px;
+}
